@@ -102,7 +102,7 @@ python visualize_predictions.py --split test --num_samples 20
 
 https://drive.google.com/drive/folders/1yuawMmNe9MUD4C2ZwITexpe4oi8KLW9a?usp=sharing
 
-*How to use
+How to use
 *   **For jpg/png folder**: (python inference.py --input "C:/path/to/images" --output "results" --weights "model_final.pth" ) type in terminal
 *   **For npy folder**: (python inference.py --input "C:/path/to/pannuke" --output "results" --weights "model_final.pth" --pannuke_format) type in terminal
 
