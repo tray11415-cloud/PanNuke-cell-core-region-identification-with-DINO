@@ -107,3 +107,7 @@ The pipeline generates:
     *   Ground Truth Mask
     *   Predicted Mask
     *   Overlays for easy comparison
+
+## 📝 License
+
+[Your License Here]
