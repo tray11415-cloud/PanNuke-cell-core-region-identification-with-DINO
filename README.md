@@ -108,6 +108,13 @@ The pipeline generates:
     *   Predicted Mask
     *   Overlays for easy comparison
 
-## 📝 License
-
-[Your License Here]
+<img width="1771" height="1194" alt="sample_0456" src="https://github.com/user-attachments/assets/5ce438a8-f084-49ef-9509-bd2af8be87c9" />
+<img width="1771" height="1194" alt="sample_0419" src="https://github.com/user-attachments/assets/3cc920cc-f6ec-4c36-a183-7479b302b458" />
+<img width="1771" height="1194" alt="sample_0356" src="https://github.com/user-attachments/assets/b6611a1c-06cc-4ced-8df6-1fc830c32565" />
+<img width="1771" height="1194" alt="sample_0102" src="https://github.com/user-attachments/assets/c4fb82fb-1841-44e7-8890-fc275b0e1a6f" />
+<img width="1771" height="1194" alt="sample_2619" src="https://github.com/user-attachments/assets/ac07348a-bd32-4a83-aff1-1ea22a98aecf" />
+<img width="1771" height="1194" alt="sample_2233" src="https://github.com/user-attachments/assets/cf9102a0-bd11-41a5-aaa7-ad69932b79b7" />
+<img width="1771" height="1194" alt="sample_1126" src="https://github.com/user-attachments/assets/5502ce7c-ced5-470c-9ded-61dc55b4f728" />
+<img width="1771" height="1194" alt="sample_1003" src="https://github.com/user-attachments/assets/4ebaac67-3c06-4f77-84b4-7e2b44ea8a53" />
+<img width="1771" height="1194" alt="sample_0914" src="https://github.com/user-attachments/assets/489e2eaf-fb6d-4be0-b533-2ec8e368efb1" />
+<img width="1771" height="1194" alt="sample_0571" src="https://github.com/user-attachments/assets/6ee45fa0-c886-4144-a2d0-73195e52c489" />
