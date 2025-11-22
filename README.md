@@ -98,7 +98,8 @@ python visualize_predictions.py --split test --num_samples 20
 └── checkpoints/                       # Saved models
 ```
 
-##Infer program link
+## 🚀 Infer project
+
 https://drive.google.com/drive/folders/1yuawMmNe9MUD4C2ZwITexpe4oi8KLW9a?usp=sharing
 #How to use
 *   **For jpg/png folder**: (python inference.py --input "C:/path/to/images" --output "results" --weights "model_final.pth" ) type in terminal
