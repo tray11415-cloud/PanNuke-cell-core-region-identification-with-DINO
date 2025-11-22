@@ -109,6 +109,7 @@ How to use
 ## 📊 Results
 
 <img width="426" height="177" alt="螢幕擷取畫面 2025-11-23 005802" src="https://github.com/user-attachments/assets/e31e5486-296f-4134-9a69-b1bd3f0a81e5" />
+
 The pipeline generates:
 
 *   **Metrics**: IoU and Dice scores for Background and Cells.
